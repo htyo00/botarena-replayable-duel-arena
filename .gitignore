@@ -1,0 +1,7 @@
+out/
+out2/
+output/
+node_modules/
+shots-raw/
+*.log
+.DS_Store
